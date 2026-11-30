@@ -1,0 +1,14 @@
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\bin\Debug\net10.0\Ring.exe
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\bin\Debug\net10.0\Ring.deps.json
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\bin\Debug\net10.0\Ring.runtimeconfig.json
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\bin\Debug\net10.0\Ring.dll
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\bin\Debug\net10.0\Ring.pdb
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.AssemblyInfo.cs
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.dll
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\refint\Ring.dll
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.pdb
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\Ring.genruntimeconfig.cache
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\Ring\Ring\obj\Debug\net10.0\ref\Ring.dll
