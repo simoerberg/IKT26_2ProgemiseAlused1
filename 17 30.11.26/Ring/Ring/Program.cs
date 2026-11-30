@@ -21,6 +21,7 @@
 
             Console.WriteLine();
             double rIn = radius - thickness, rOut = radius + thickness;
+
             
             for (double y = radius; y >= -radius; --y)
             {
@@ -38,6 +39,12 @@
                 }
                 Console.WriteLine();
             }
+            double ümbermõõt = 2 * (Math.PI * radius);
+            Console.WriteLine("Ringi ümbermõõt on: " + ümbermõõt);
+
+            double pindala = Math.PI * (radius * radius);
+            Console.WriteLine("Ringi pindala on: " + pindala);
+            Console.ReadKey();
         }
     }
 }
