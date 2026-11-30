@@ -1,0 +1,14 @@
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\bin\Debug\net10.0\MethodCall.exe
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\bin\Debug\net10.0\MethodCall.deps.json
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\bin\Debug\net10.0\MethodCall.runtimeconfig.json
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\bin\Debug\net10.0\MethodCall.dll
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\bin\Debug\net10.0\MethodCall.pdb
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.AssemblyInfo.cs
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.dll
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\refint\MethodCall.dll
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.pdb
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\MethodCall.genruntimeconfig.cache
+C:\Users\opilane\source\repos\IKT26_2ProgemiseAlused1\17 30.11.26\MethodCall\MethodCall\obj\Debug\net10.0\ref\MethodCall.dll
